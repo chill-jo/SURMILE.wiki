@@ -232,7 +232,7 @@ https://surmile.o-r.kr/login/oauth2/code/google
 
 <br>
 
-![oauth2사진]() <br>
+![oauth2사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/troubleshooting/4/1.png) <br>
 
 <br>
 
