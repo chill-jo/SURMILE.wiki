@@ -57,15 +57,15 @@
 
 - 캐싱 전
 
-![캐싱 전 표사진]()<br>
-![캐싱 전그래]()<br>
+![캐싱 전 표사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/1.png)<br>
+![캐싱 전그래](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/2.png)<br>
 
 <br>
 
 - 캐싱 후
 
-![캐싱 후 표사진]()<br>
-![캐싱 후 그래프]()<br>
+![캐싱 후 표사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/3.png)<br>
+![캐싱 후 그래프](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/4.png)<br>
 
 <br>
 
