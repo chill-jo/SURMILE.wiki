@@ -62,9 +62,16 @@
 
 ***
 
+# 📈Performance Testing 
+> - [_**동시성 제어 테스트**_]()
+> - [_**캐시 성능 테스트**_]() 
+<br>
+
+***
+
 # 🚀Improvement
-> - 개선방향 #1 - [_**개선1**_]()
-> - 개선방향 #2 - [_**개선2**_]()
+> - 개선방향 #1 - [_**개선1**_](https://github.com/chill-jo/surveyApp/wiki/Performance-Testing-%E2%80%90-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%A0%9C%EC%96%B4-%ED%85%8C%EC%8A%A4%ED%8A%B8)
+> - 개선방향 #2 - [_**개선2**_](https://github.com/chill-jo/surveyApp/wiki/Performance-Testing-%E2%80%90-%EC%BA%90%EC%8B%9C-%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
 <br>
 
