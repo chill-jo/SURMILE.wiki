@@ -34,12 +34,7 @@
 - [자바 LocalDateTime 타입 변환 에러](https://github.com/chill-jo/surveyApp/wiki/Troubleshooting-%E2%80%90-%EC%9E%90%EB%B0%94-LocalDateTime-%ED%83%80%EC%9E%85-%EB%B3%80%ED%99%98-%EC%97%90%EB%9F%AC)
 - [소셜 로그인 구현](https://github.com/chill-jo/surveyApp/wiki/Troubleshooting-%E2%80%90-%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B5%AC%ED%98%84)
 
-# 🚀 Improvement
-- 개선방향 #1
-- 개선방향 #2
+# 📈Performance Testing 
 
-# 🤝 Collaboration
-- 
-
-# 🪞 Retrospective & Outcome
-- 
+- [동시성 제어 테스트](https://github.com/chill-jo/surveyApp/wiki/Performance-Testing-%E2%80%90-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%A0%9C%EC%96%B4-%ED%85%8C%EC%8A%A4%ED%8A%B8)
+- [캐시 성능 테스트](https://github.com/chill-jo/surveyApp/wiki/Performance-Testing-%E2%80%90-%EC%BA%90%EC%8B%9C-%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8) 
