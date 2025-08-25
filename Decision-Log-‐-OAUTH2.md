@@ -43,7 +43,7 @@ OAuth2:
 ***
 
 ## 구글 소셜 로그인 흐름
-![소셜로그인흐름사진]() <br> <br>
+![소셜로그인흐름사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/decision-log/7/1.png) <br> <br>
 
 ***
 
