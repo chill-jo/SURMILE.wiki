@@ -3,6 +3,7 @@ Welcome to the 😀Surmile wiki!
 ### 설계 산출물
 - [ERD](https://github.com/chill-jo/surveyApp/wiki/ERD)
 - [API 명세서](https://github.com/chill-jo/surveyApp/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
+- [Use Case Diagram](https://github.com/chill-jo/surveyApp/wiki/Use-Case-Diagram)
 - [Bounded Context](https://github.com/chill-jo/surveyApp/wiki/BoundedContext)
 - [Aggregate](https://github.com/chill-jo/surveyApp/wiki/Aggregate)
 
