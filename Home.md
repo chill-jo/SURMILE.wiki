@@ -19,9 +19,11 @@
   > - [Conventions](https://github.com/chill-jo/surveyApp/wiki/Conventions)
 - ## Architecture & Diagrams
   > - [ERD](https://github.com/chill-jo/surveyApp/wiki/ERD)
+  > - [Event Storming](https://github.com/chill-jo/surveyApp/wiki/Event-Storming)
   > - [Use Case Diagram](https://github.com/chill-jo/surveyApp/wiki/Use-Case-Diagram)
   > - [Bounded Context](https://github.com/chill-jo/surveyApp/wiki/BoundedContext)
   > - [Aggregate](https://github.com/chill-jo/surveyApp/wiki/Aggregate)
+  > - [Event Flow](https://github.com/chill-jo/surveyApp/wiki/Event-Flow)
   > - [Deployment Diagram](https://github.com/chill-jo/surveyApp/wiki/Deployment-Diagram)
 
 <br>
