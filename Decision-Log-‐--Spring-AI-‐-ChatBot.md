@@ -247,7 +247,6 @@ public class DocumentSearcher {
 ![포인트질문생성](https://github.com/user-attachments/assets/44d769e8-44ea-41fc-8842-ca54203a02d9) <br> <br>
 2. 포인트 정책 관련 문서 탐색 후 답변 생성 <br>
 ![포인트답변생성](https://github.com/user-attachments/assets/d41a40b7-23ea-43a5-b8f5-bdf0ee405df4) <br> <br>
-
 ***
 
 ## 배운 점
