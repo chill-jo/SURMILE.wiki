@@ -1,4 +1,11 @@
-Welcome to the 😀Surmile wiki!
+
+***
+
+# 🎉 Welcome to the 😀 Surmile Wiki! 🎉
+
+***
+
+<br>
 
 # 📝Overview
 > - [READ ME!](https://github.com/chill-jo/surveyApp/blob/dev-v2/README.md)
