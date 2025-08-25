@@ -202,11 +202,11 @@ public UserResponseDto updateMyInfo(Long userId, UserRequestDto requestDto){
 ### 검증 테스트
 
 1. 설문 생성 시 부적절한 제목 및 내용 입력 <br>
-![부적절내용사진]() <br> <br>
+![부적절내용사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/decision-log/2/1.png) <br> <br>
 2. 감지한 대상 및 내용을 로그로 출력 <br>
-![감지로그사진]() <br> <br>
+![감지로그사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/decision-log/2/2.png) <br> <br>
 3. Moderation event DB에 저장 <br>
-![db저장사진]() <br> <br>
+![db저장사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/decision-log/2/3.png) <br> <br>
 
 ***
 
