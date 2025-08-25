@@ -27,8 +27,8 @@
 ### 방식:
 
 - 실제 테스트 실행 결과에서 스니펫을 추출하여 문서를 생성한다. <br>
-![restdocs 코드사진]() <br> <br>
-![restdocs생성패키지사진]() <br> <br>
+![restdocs 코드사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/decision-log/6/1.png) <br> <br>
+![restdocs생성패키지사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/decision-log/6/2.png) <br> <br>
 
 ### 장점:
 
