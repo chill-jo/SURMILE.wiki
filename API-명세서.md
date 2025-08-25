@@ -1,1 +1,1 @@
-링크
+[text](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/api_docs.html)
