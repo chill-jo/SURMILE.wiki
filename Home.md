@@ -2,13 +2,16 @@ Welcome to the 😀Surmile wiki!
 
 ### 설계 산출물
 - [ERD](https://github.com/chill-jo/surveyApp/wiki/%EC%84%A4%EA%B3%84-%EC%82%B0%EC%B6%9C%EB%AC%BC)
+- [API 명세서]()
 - [Bounded Context]()
 - [Aggregate]()
-- [API 명세서]
+
 ### 구현 산출물
 - [READ ME](https://github.com/chill-jo/surveyApp/blob/dev-v2/README.md)
 
 ### 개발 산출물
+- [트러블슈팅]()
+
 
 ### 시스템 발전 방향
 
