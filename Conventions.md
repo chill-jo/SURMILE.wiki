@@ -1,4 +1,4 @@
-- [Java Code Style]()
-- [Directory Structure]()
-- [Git Convention]()
-- [Common API Responses]()
+- [Java Code Style](https://github.com/chill-jo/surveyApp/wiki/Conventions-%E2%80%90-JavaCodeStyle)
+- [Directory Structure](https://github.com/chill-jo/surveyApp/wiki/Conventions-%E2%80%90-Directory-Structure)
+- [Git Convention](https://github.com/chill-jo/surveyApp/wiki/Conventions-%E2%80%90-Git-Convention)
+- [Common API Responses](https://github.com/chill-jo/surveyApp/wiki/Conventions-%E2%80%90-Common-API-Response)
