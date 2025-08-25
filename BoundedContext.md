@@ -1,1 +1,1 @@
-[사진링크]()
+![사진링크](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/bounded%20context.png)
