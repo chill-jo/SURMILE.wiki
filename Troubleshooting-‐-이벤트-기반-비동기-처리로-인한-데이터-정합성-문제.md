@@ -28,7 +28,7 @@
 
 <br>
 
-![주문생성사가패턴사진]() <br>
+![주문생성사가패턴사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/troubleshooting/1/1.png) <br>
 
 <br>
 
@@ -47,7 +47,7 @@
 
 <br>
 
-![이벤트발행실패시사진]() <br>
+![이벤트발행실패시사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/troubleshooting/1/2.png) <br>
 
 <br>
 
@@ -62,11 +62,11 @@
 
 - **Outbox의 도입**
 
-![아웃박스오더생성사진]() <br>
+![아웃박스오더생성사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/troubleshooting/1/3.png) <br>
 
 <br>
 
-![아웃박스오더흐름]() <br>
+![아웃박스오더흐름](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/troubleshooting/1/4.png) <br>
 
 <br>
 
@@ -89,15 +89,15 @@ public class OrderOutboxScheduler {
 
 ### 4.결과
 
-![포스트맨결제준비]() <br>
+![포스트맨결제준비](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/troubleshooting/1/5.png) <br>
 
 <br>
 
-![포스트맨결제취소]() <br>
+![포스트맨결제취소](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/troubleshooting/1/6.png) <br>
 
 <br>
 
-![결제취소db사진]() <br>
+![결제취소db사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/troubleshooting/1/7.png) <br>
 
 <br>
 
