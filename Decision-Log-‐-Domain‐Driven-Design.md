@@ -5,7 +5,7 @@
     - 도메인이 독립적으로 진화하기 어렵고, 유지보수성이 저하된다.
     - 특히 양방향 연관을 허용하면 **순환 참조** 위험까지 발생한다. 이는 빌드/배포 단계에서도 복잡성을 가중시킨다.
 
-![기존연관관계사진]() <br> <br>
+![기존연관관계사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/decision-log/3/1.png) <br> <br>
 
 - **트랜잭션 경계 설정의 복잡성 → 데이터 정합성 보장할 수 없음**
     - 여러 엔티티가 직접 결합된 상태에서 한 트랜잭션에 묶이게 되면, 트랜잭션 경계가 모호해졌다.
@@ -33,7 +33,7 @@
 ***
 
 ## 애그리거트 분석 
-![애그리거트사진]() <br> <br>
+![애그리거트사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/decision-log/3/2.png) <br> <br>
 
 ### 애그리거트 분석 및 설계
 
@@ -54,8 +54,8 @@
 - Survey 애그리거트 내에서는 Survey가 Question과 Option을 포함하는 관계를 **간접 참조** 방식의 `@OneToMany` 연관관계로 설계하였다.
     - 이를 통해 애그리거트 루트(Survey)를 통해서만 하위 엔티티(Question, Option)에 접근하도록 제한함으로써, 애그리거트 경계를 명확히 하고 도메인 모델의 응집도를 유지하였다.<br><br>
 
-![mvp erd사진]() <br> <br>
-![v2 erd사진]() <br> <br>
+![mvp erd사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/decision-log/3/3.png) <br> <br>
+![v2 erd사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/decision-log/3/4.png) <br> <br>
 
 ## 파사드 패턴
 
@@ -97,7 +97,7 @@ public class SurveyAnswerQueryService implements SurveyAnswerFacade {
     
     ### → **SAGA 패턴 적용**
 
-![사가패턴사진]() <br> <br>
+![사가패턴사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/decision-log/3/5.png) <br> <br>
 
 - 발행 도메인은 초기 요청 처리 시 대기 상태(`pending`)로 상태를 설정하고, 수신 도메인은 이벤트 수신 후 비즈니스 로직을 실행하며 성공 또는 실패 결과에 따라 이벤트를 다시 발행한다.
 - 발행 도메인은 수신 결과 이벤트를 받아 상태를 갱신함으로써, 수신 측 로직 실패 시에도 발행 측의 상태를 변경할 수 있도록 보장한다.
