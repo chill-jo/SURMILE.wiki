@@ -40,7 +40,7 @@ ERROR 88797 --- [surveyApp] [io-8080-exec-81] o.h.engine.jdbc.spi.SqlExceptionHe
 
 ### 3. 해결과정
 
-![db격리수준사진]() <br>
+![db격리수준사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/troubleshooting/2/1.png) <br>
 
 <br>
 
@@ -62,7 +62,7 @@ ERROR 88797 --- [surveyApp] [io-8080-exec-81] o.h.engine.jdbc.spi.SqlExceptionHe
 
 <br>
 
-![분리전성능사진]() <br>
+![분리전성능사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/troubleshooting/2/2.png) <br>
 
 <br>
 
@@ -74,7 +74,7 @@ ERROR 88797 --- [surveyApp] [io-8080-exec-81] o.h.engine.jdbc.spi.SqlExceptionHe
 
 <br>
 
-![분리후성능사진]() <br>
+![분리후성능사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/troubleshooting/2/3.png) <br>
 
 도메인 분리로 에러율이 0%로 100% 감소
 
@@ -88,7 +88,7 @@ ERROR 88797 --- [surveyApp] [io-8080-exec-81] o.h.engine.jdbc.spi.SqlExceptionHe
 
 약 146원의 차이가 발생함
 
-![146포인트사진]() <br>
+![146포인트사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/troubleshooting/2/4.png) <br>
 
 <br>
 
@@ -172,9 +172,9 @@ ERROR 88797 --- [surveyApp] [io-8080-exec-81] o.h.engine.jdbc.spi.SqlExceptionHe
 
 <br>
 
-![성능저하사진]() <br>
+![성능저하사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/troubleshooting/2/5.png) <br>
 
-![포인트0사진]() <br>
+![포인트0사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/troubleshooting/2/6.png) <br>
 
 <br>
 
@@ -186,7 +186,7 @@ ERROR 88797 --- [surveyApp] [io-8080-exec-81] o.h.engine.jdbc.spi.SqlExceptionHe
 
 <br>
 
-![비관락다이어그램]() <br>
+![비관락다이어그램](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/troubleshooting/2/7.png) <br>
 
 <br>
 
@@ -195,7 +195,7 @@ ERROR 88797 --- [surveyApp] [io-8080-exec-81] o.h.engine.jdbc.spi.SqlExceptionHe
 
 <br>
 
-![레디스다이어그램]() <br>
+![레디스다이어그램](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/troubleshooting/2/8.png) <br>
 
 <br>
 
