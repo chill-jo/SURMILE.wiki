@@ -1,1 +1,1 @@
-![Event Storming]()
+![Event Storming](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/event_storming.jpg)
