@@ -18,22 +18,22 @@
 ## 구현 과정 - Github Actions 사용
 
 1. Actions만을 사용한 배포 <br> <br>
-![actions만사용배포흐름사진]() <br> <br>
+![actions만사용배포흐름사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/decision-log/9/1.png) <br> <br>
 
 > 자동 배포로 전환하는 것이 1차 목표이기 때문에, Actions를 먼저 사용해 보고 학습하는 것에 중점을 두었음
 
-![actions스크립트사진]() <br> <br>
+![actions스크립트사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/decision-log/9/2.png) <br> <br>
 - 장점 : 더 이상 수동 배포를 하지 않아도 됨
 - 단점 : 처음 배포 환경을 구축하는데 어렵고 오랜 시간이 걸림, 서버 구동에 필요한 여러 의존성을 서버에서 직접 설치, 설정해야함. 환경에 따른 제약을 많이 받기 때문에 분산 서비스 구조에서는 동일한 환경을 구축하기 까다로움
 
 2. Actions + Docker 환경에 배포 <br> <br>
-![actions+docker배포흐름사진]() <br> <br>
+![actions+docker배포흐름사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/decision-log/9/3.png) <br> <br>
 > Actions만 사용할 때의 환경 구성이 복잡하고 분산 구조에서 구축할 시 불리하기 때문에 추후 분산 구조로 변경할 가능성을 염두에 두고 
 > 일관적인 환경을 제공하는 Docker를 사용하여 구축하게 되었음 
 
 <br> 
 
-![dockercompose파일사진]() <br> <br>
+![dockercompose파일사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/decision-log/9/4.png) <br> <br>
 
 - 장점: 도커 이미지로 배포, 실행하며 도커 컴포즈로 추가 인프라 서비스까지 동시에 실행하고 관리할 수 있어 편리함. 일관적인 환경을 제공하기 때문에 분산 서비스에서 사용하기 좋음
 - 단점: 도커 파일, 도커 컴포즈 파일을 만들어야 하고, 사용 방법이 어려워 학습과 숙달이 필요함. 도커 컨테이너에 대한 이해가 필요함
@@ -43,11 +43,11 @@
 
 <br> 
 
-![test-coverage workflow파일]() <br> 
+![test-coverage workflow파일](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/decision-log/9/5.png) <br> 
 
 <br>
 
-![깃헙커버리지코멘트사진]() <br>
+![깃헙커버리지코멘트사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/decision-log/9/6.png) <br>
 
  <br>
 
