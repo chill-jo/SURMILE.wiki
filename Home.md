@@ -18,7 +18,7 @@
 - ## Convention
   > - [Conventions](https://github.com/chill-jo/surveyApp/wiki/Conventions)
 - ## Architecture & Diagrams
-  > - [ERD](https://github.com/chill-jo/SURMILE/blob/main/src/docs/assets/erd_v2.png)
+  > - [ERD](https://github.com/chill-jo/surveyApp/wiki/Erd)
   > - [Event Storming](https://github.com/chill-jo/surveyApp/wiki/Event-Storming)
   > - [Use Case Diagram](https://github.com/chill-jo/surveyApp/wiki/Use-Case-Diagram)
   > - [Bounded Context](https://github.com/chill-jo/surveyApp/wiki/BoundedContext)
