@@ -54,10 +54,10 @@
 - Survey 애그리거트 내에서는 Survey가 Question과 Option을 포함하는 관계를 **간접 참조** 방식의 `@OneToMany` 연관관계로 설계하였다.
     - 이를 통해 애그리거트 루트(Survey)를 통해서만 하위 엔티티(Question, Option)에 접근하도록 제한함으로써, 애그리거트 경계를 명확히 하고 도메인 모델의 응집도를 유지하였다.<br><br>
 
-![mvp erd사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/decision-log/3/3.png) <br> <br>
-기존 ERD
-![v2 erd사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/decision-log/3/4.png) <br> <br>
-간접참조 적용 후 ERD
+![mvp erd사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/decision-log/3/3.png) <br>
+기존 ERD  <br> <br>
+![v2 erd사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/decision-log/3/4.png) <br>
+간접참조 적용 후 ERD  <br>
 
 ## 파사드 패턴
 
