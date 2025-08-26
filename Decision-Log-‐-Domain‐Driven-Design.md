@@ -55,7 +55,9 @@
     - 이를 통해 애그리거트 루트(Survey)를 통해서만 하위 엔티티(Question, Option)에 접근하도록 제한함으로써, 애그리거트 경계를 명확히 하고 도메인 모델의 응집도를 유지하였다.<br><br>
 
 ![mvp erd사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/decision-log/3/3.png) <br> <br>
+기존 ERD
 ![v2 erd사진](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/decision-log/3/4.png) <br> <br>
+간접참조 적용 후 ERD
 
 ## 파사드 패턴
 
