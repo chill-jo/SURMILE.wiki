@@ -106,3 +106,6 @@
 - 요청 처리 성능은 Lettuce < Redisson < Redisson 이며 TPS가 약 6/sec 씩 차이가 난다.
 - Lettuce는 성능으로나 구현복잡도로나 Redisson보다 떨어지므로 탈락했고
 - 비관적 락과 Redisson 중에 성능은 떨어지지만 확장성까지 고려하여 Redisson을 선택하였다.
+
+
+## [락 본문 바로가기](https://github.com/chill-jo/SURMILE/wiki/Decision-Log-%E2%80%90--Lock)
