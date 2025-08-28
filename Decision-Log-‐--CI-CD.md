@@ -1,3 +1,4 @@
+![Deployment Diagram](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/deployment_diagram.png)
 ## 도입 이유
 
 ### 도입 배경
