@@ -249,3 +249,4 @@ public void saveSurveyAnswer(Long surveyId, SurveyAnswerRequestDto requestDto, L
 - 동시성 제어 테스트 방법에 대해 학습하였음
 
 
+## [락 성능 테스트 바로가기](https://github.com/chill-jo/SURMILE/wiki/Performance-Testing-%E2%80%90-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%A0%9C%EC%96%B4-%ED%85%8C%EC%8A%A4%ED%8A%B8)
