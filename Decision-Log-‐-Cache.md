@@ -156,3 +156,4 @@ public SurveyQuestionDto startSurvey(Long userId, Long surveyId) {
 > - **부하테스트 목표 설정(시나리오)에 따라 다른 테스트 방법**
 > - **캐시 적용에 따른 성능 향상도 확인**
 
+## [캐싱 성능 테스트 바로가기](https://github.com/chill-jo/SURMILE/wiki/Performance-Testing-%E2%80%90-%EC%BA%90%EC%8B%9C-%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8)
