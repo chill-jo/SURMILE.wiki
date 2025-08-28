@@ -1,1 +1,1 @@
-![Deployment Diagram](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/deployment_diagram.png)
+![Deployment Diagram](https://github.com/chill-jo/surveyApp/blob/main/src/docs/assets/deployment_diagram.png)
