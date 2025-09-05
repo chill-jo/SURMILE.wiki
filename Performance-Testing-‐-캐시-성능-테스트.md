@@ -44,7 +44,7 @@
 
 ### 6. 테스트 결과
 
-## 스파이크 테스트
+#### 스파이크 테스트
 
 | | 최대 유저 수 | 요청 횟수 |
 |-|---- | ---- |
@@ -58,6 +58,13 @@
 - 캐시 적용 후<br>
 ![캐싱 후 스파이크 테스트](https://github.com/chill-jo/surveyApp/blob/dev-v3/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/Cache_1900_spike.png)
 
+- 결과 데이터 비교
+
+|  | 처리량 | 처리 소요시간 | TPS |
+|--| ----| -----| ----| ----|
+|캐싱 전 | 1200 | 4.5s | 266/sec |
+|캐싱 후 | 1899 | 3.8s | 497/sec |
+
 #### 부하 테스트
 
 | | 유저 수 ramp up |
@@ -68,29 +75,36 @@
 (900 초과 시 자원 고갈로 time out 연결 해제)
 
 - 캐시 적용 전<br>
-![캐싱 전 스파이크 테스트](https://github.com/chill-jo/surveyApp/blob/dev-v3/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/NoCache_1-900_rampup.png)<br>
+![캐싱 전 부하 테스트](https://github.com/chill-jo/surveyApp/blob/dev-v3/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/NoCache_1-900_rampup.png)<br>
 - 캐시 적용 후<br>
-![캐싱 후 스파이크 테스트](https://github.com/chill-jo/surveyApp/blob/dev-v3/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/Cache_1-900_rampup.png)
+![캐싱 후 부하 테스트](https://github.com/chill-jo/surveyApp/blob/dev-v3/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/Cache_1-900_rampup.png)
 
-## 내구성 테스트
+- 결과 데이터 비교
+
+|  | 처리량| 처리 소요시간 | TPS |
+|--| ----| -----| ----| ----|
+|캐싱 전 | 9260 | 30s | 307/sec |
+|캐싱 후 | 28688 | 30s | 952/sec |
+
+#### 내구성 테스트
 
 | | 유저 수 | 요청 시간 |
-|-|---- | ---- | ---- |
+|-|---- | ---- |
 |캐시 적용 전| 900 | 5m |
 |캐시 적용 후| 900 | 5m |
 
 - 캐시 적용 전<br>
-![캐싱 전 스파이크 테스트](https://github.com/chill-jo/surveyApp/blob/dev-v3/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/NoCache_900_5m.png)<br>
+![캐싱 전 내구성 테스트](https://github.com/chill-jo/surveyApp/blob/dev-v3/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/NoCache_900_5m.png)<br>
 - 캐시 적용 후<br>
-![캐싱 후 스파이크 테스트](https://github.com/chill-jo/surveyApp/blob/dev-v3/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/Cache_900_5m.png)
+![캐싱 후 내구성 테스트](https://github.com/chill-jo/surveyApp/blob/dev-v3/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/Cache_900_5m.png)
 
 
 - 결과 데이터 비교
 
-|  | 에러율 | 처리 소요시간 | TPS | 결과 |
-|--| ----| -----| ----| ----|
-|캐싱 전 | 0% | 14s | 1520.8/sec | 캐싱 후의 0.31배 속도 |
-|캐싱 후 | 0% | 6s | 4897.2/sec | 캐싱 전의 3.22배 속도 |
+|  | 처리량 | 처리 소요시간 | TPS |
+|--| ----| -----| ----|
+|캐싱 전 | 119634 | 5m | 395/sec |
+|캐싱 후 | 377301 | 5m | 1252/sec |
 
 ***
 
