@@ -44,7 +44,7 @@
 
 ### 6. 테스트 결과
 
-- 스파이크 테스트
+## 스파이크 테스트
 
 | | 최대 유저 수 | 요청 횟수 |
 |-|---- | ---- |
@@ -58,7 +58,7 @@
 - 캐시 적용 후<br>
 ![캐싱 후 스파이크 테스트](https://github.com/chill-jo/surveyApp/blob/dev-v3/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/Cache_1900_spike.png)
 
-- 부하 테스트
+## 부하 테스트
 
 | | 유저 수 ramp up |
 |-|---- |
@@ -72,7 +72,7 @@
 - 캐시 적용 후<br>
 ![캐싱 후 스파이크 테스트](https://github.com/chill-jo/surveyApp/blob/dev-v3/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/Cache_1-900_rampup.png)
 
-- 내구성 테스트
+## 내구성 테스트
 
 | | 유저 수 | 요청 시간 |
 |-|---- | ---- | ---- |
