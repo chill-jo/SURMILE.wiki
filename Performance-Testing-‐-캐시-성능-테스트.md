@@ -7,7 +7,7 @@
 
 ### **2.** 테스트 환경
 
-- JMeter 5.6.3
+- K6
 - JDK 17
 - Spring Boot 3.5.3
 - MySql 8.0
