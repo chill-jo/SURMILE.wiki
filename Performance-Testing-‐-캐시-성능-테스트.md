@@ -42,9 +42,9 @@
 
 * 서버 성능 상 순간 처리 가능한 최대 유저 수 입니다.
 
-- 캐시 적용 전
+- 캐시 적용 전<br>
 ![캐싱 전 스파이크 테스트](https://github.com/chill-jo/surveyApp/blob/dev-v3/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/NoCache_1200_spike.png)<br>
-- 캐시 적용 후
+- 캐시 적용 후<br>
 ![캐싱 후 스파이크 테스트](https://github.com/chill-jo/surveyApp/blob/dev-v3/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/Cache_1900_spike.png)
 
 - 테스트 조건
