@@ -65,6 +65,7 @@
 |캐시 적용 전| 1200 | 4.5s | 266/sec |
 |캐시 적용 후| 1899 | 3.8s | 497/sec |
 
+***
 #### 부하 테스트
 
 | | 유저 수 ramp up |
@@ -79,6 +80,7 @@
 - 캐시 적용 후<br>
 ![캐싱 후 부하 테스트](https://github.com/chill-jo/surveyApp/blob/dev-v3/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/Cache_1-900_rampup.png)
 
+***
 - 결과 데이터 비교
 
 |  | 처리량| 처리 소요시간 | TPS |
@@ -97,7 +99,6 @@
 ![캐싱 전 내구성 테스트](https://github.com/chill-jo/surveyApp/blob/dev-v3/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/NoCache_900_5m.png)<br>
 - 캐시 적용 후<br>
 ![캐싱 후 내구성 테스트](https://github.com/chill-jo/surveyApp/blob/dev-v3/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/Cache_900_5m.png)
-
 
 - 결과 데이터 비교
 
