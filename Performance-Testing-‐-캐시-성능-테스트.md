@@ -80,7 +80,6 @@
 - 캐시 적용 후<br>
 ![캐싱 후 부하 테스트](https://github.com/chill-jo/surveyApp/blob/dev-v3/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/Cache_1-900_rampup.png)
 
-***
 - 결과 데이터 비교
 
 |  | 처리량| 처리 소요시간 | TPS |
@@ -88,6 +87,7 @@
 |캐시 적용 전| 9260 | 30s | 307/sec |
 |캐시 적용 후| 28688 | 30s | 952/sec |
 
+***
 #### 내구성 테스트
 
 |  | 유저 수 | 요청 시간 |
