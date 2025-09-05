@@ -40,8 +40,8 @@
 |캐시 적용 전| 1200 | 1 | 1200|
 |캐시 적용 후| 1900 | 1 | 1900| 
 
-![캐싱 전 스파이크 테스트](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/NoCache_1200_spike.png)<br>
-![캐싱 후 스파이크 테스트](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/Cache_1900_spike.png)
+![캐싱 전 스파이크 테스트](https://github.com/chill-jo/surveyApp/blob/dev-v3/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/NoCache_1200_spike.png)<br>
+![캐싱 후 스파이크 테스트](https://github.com/chill-jo/surveyApp/blob/dev-v3/src/docs/assets/performance-testing/%EC%BA%90%EC%8B%9C/Cache_1900_spike.png)
 
 - 테스트 조건
 
