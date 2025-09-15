@@ -23,7 +23,7 @@ Deadlock found when trying to get lock; try restarting transaction
         
         → 포인트 수정, 히스토리 저장 두 가지의 쓰기 트랜잭션의 락을 점유하는 순서가 달라져 같은 row/리소스를 서로 기다리며 교착 상태가 발생한다. 
         
-        → 교착 감지 시 자동으로 한 쪽 트랜잭션을 kill.
+        → 교착 감지 시 자동으로 한 쪽 트랜잭션을 롤백.
 
 ```
 WARN 88797 --- [surveyApp] [io-8080-exec-57] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 1213, SQLState: 40001
