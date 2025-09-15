@@ -1,2 +1,3 @@
 ![사진링크](https://github.com/chill-jo/surveyApp/blob/dev-v2/src/docs/assets/erd_v2.png)
-<img width="1955" height="1274" alt="image" src="https://github.com/user-attachments/assets/6d0921b7-eb06-4418-a5dc-fb5163495f7e" />
+<img width="1753" height="1154" alt="image" src="https://github.com/user-attachments/assets/37b092f2-88c7-4c50-87cb-f3d6a63eca1e" />
+
