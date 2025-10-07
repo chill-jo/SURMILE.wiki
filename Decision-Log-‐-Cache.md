@@ -19,6 +19,8 @@ Cache 도입 배경
 2. 캐시 적용 후: 처리한 트래픽 수, TPS, 처리 소요 시간
 3. 결과: 캐시 적용 전과 후를 비교하여 성능향상도를 체크
 
+## [캐싱 성능 테스트 바로가기](https://github.com/chill-jo/SURMILE/wiki/Performance-Testing-%E2%80%90-%EC%BA%90%EC%8B%9C-%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8)
+
 ## 의사결정 배경 및 요구사항
 
 ### 비즈니스 요구사항
@@ -143,7 +145,6 @@ public SurveyQuestionDto startSurvey(Long userId, Long surveyId) {
     return surveyMapper.toSurveyQuestionDto(survey); // value로 저장
 }
 ```
-- 성능 테스트 결과는 별도로 작성
 
 ***
 
@@ -161,5 +162,3 @@ public SurveyQuestionDto startSurvey(Long userId, Long surveyId) {
 > - **데이터타입 변환 직렬화/역직렬화 개념**
 > - **부하테스트 목표 설정(시나리오)에 따라 다른 테스트 방법**
 > - **캐시 적용에 따른 성능 향상도 확인**
-
-## [캐싱 성능 테스트 바로가기](https://github.com/chill-jo/SURMILE/wiki/Performance-Testing-%E2%80%90-%EC%BA%90%EC%8B%9C-%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8)
