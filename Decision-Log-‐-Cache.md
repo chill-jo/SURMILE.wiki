@@ -19,7 +19,7 @@ Cache 도입 배경
 2. 캐시 적용 후: 처리한 트래픽 수, TPS, 처리 소요 시간
 3. 결과: 캐시 적용 전과 후를 비교하여 성능향상도를 체크
 
-## [캐싱 성능 테스트 바로가기](https://github.com/chill-jo/SURMILE/wiki/Performance-Testing-%E2%80%90-%EC%BA%90%EC%8B%9C-%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8)
+### [캐싱 성능 테스트 바로가기](https://github.com/chill-jo/SURMILE/wiki/Performance-Testing-%E2%80%90-%EC%BA%90%EC%8B%9C-%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
 ## 의사결정 배경 및 요구사항
 
