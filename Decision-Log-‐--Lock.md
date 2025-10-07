@@ -1,4 +1,4 @@
-## 도입 이유 :
+## 도입 이유
 
 ### 동시성 제어 도입 배경
 
@@ -16,6 +16,8 @@
 3. Lettuce: 500명이 동시에 설문 응답 요청
 4. Redisson: 500명이 동시에 설문 응답 요청
 ```
+
+### [락 성능 테스트 바로가기](https://github.com/chill-jo/SURMILE/wiki/Performance-Testing-%E2%80%90-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%A0%9C%EC%96%B4-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
 ## 의사결정 배경 및 요구사항
 
@@ -247,6 +249,3 @@ public void saveSurveyAnswer(Long surveyId, SurveyAnswerRequestDto requestDto, L
 - 락 기술별 장단점, 효과, 구현 방법 등을 학습하였음
 - AOP와 SpEL 연산 처리에 대해 학습하였음
 - 동시성 제어 테스트 방법에 대해 학습하였음
-
-
-## [락 성능 테스트 바로가기](https://github.com/chill-jo/SURMILE/wiki/Performance-Testing-%E2%80%90-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%A0%9C%EC%96%B4-%ED%85%8C%EC%8A%A4%ED%8A%B8)
